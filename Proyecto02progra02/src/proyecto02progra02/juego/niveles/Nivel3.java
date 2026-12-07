@@ -38,8 +38,8 @@ public class Nivel3 extends NivelBase {
         j.agregar(new Estrella(542, 1250));
         j.agregar(new Estrella(749, 1120));
         j.agregar(new Estrella(846, 760));
-        j.agregar(new Tabla(210, 924, 330, GROSOR_TABLA, false));
-        j.agregar(new Tabla(530, 924, 330, GROSOR_TABLA, false));
-        j.agregar(new Tabla(650, 770, 320, GROSOR_TABLA, true));
+        j.agregar(new Tabla(210, 724, 330, GROSOR_TABLA, false));
+        j.agregar(new Tabla(530, 724, 330, GROSOR_TABLA, false));
+        j.agregar(new Tabla(650, 570, 320, GROSOR_TABLA, true));
     }
 }

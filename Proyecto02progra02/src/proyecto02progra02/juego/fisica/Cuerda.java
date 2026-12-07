@@ -7,7 +7,7 @@ import com.badlogic.gdx.graphics.g2d.TextureRegion;
 public class Cuerda {
     private static final float LARGO_SEGMENTO = 28f;
 
-    private final NodoCuerda ancla;
+    private final NodoCuerda ancla; 
     private final Particula bola;
     private final float longitud;
     private final float largoEnlace;
